@@ -1,6 +1,6 @@
 # Stakeholder Needs
 
-## **1. The product should be able to carry payload.**
+**## 1. The product should be able to carry payload.**
 ## 2. The product should be stable and balance well.
 ## 3. The product must be able to perform given task without getting disturbed.
 ## 4. The product should rigidly hold the payload.
