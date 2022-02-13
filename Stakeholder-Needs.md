@@ -12,9 +12,13 @@
 
 **6. The product must be durable with good operating life.**
 
-**7. The product should be non-hazarardous to users.**
+**7. The product should be non-hazardous to users.**
 
 **8. The product should be operative in rough terrains.**
+
+**9. all the mechanism of product should be visible.**
+
+
 
 **9. The product must be remotely accessed within some particular range.**
 
