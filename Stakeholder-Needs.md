@@ -18,9 +18,7 @@
 
 **9. all the mechanism of product should be visible.**
 
+**10. The product must be remotely accessed within some particular range.**
 
-
-**9. The product must be remotely accessed within some particular range.**
-
-**10. The product should be easy to maintain and the parts can be easily replaceable.**
+**11. The product should be easy to maintain and the parts can be easily replaceable.**
 
