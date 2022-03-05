@@ -1,0 +1,1 @@
+To design a compact and automatic two wheeled self balancing robot for teaching MSD and MBD, that can carry a small payload of around 250 gms and should be controled through bluetooth app. The robot should be available in the form of a kit so that students can dismantle and assemble and learn how to operate. The robot should be portable and cost effective.
